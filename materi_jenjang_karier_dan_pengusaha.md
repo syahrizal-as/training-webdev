@@ -690,3 +690,54 @@ ambil langkah kecil yang nyata."
 **Inti materi:** Bukan menentukan satu jalan untuk selamanya, melainkan
 membantu peserta memahami pilihan dan mulai mempersiapkan masa depannya
 dengan sadar.
+
+---
+
+## 12. Referensi dan Bacaan Lanjutan
+
+Bagian ini dapat dibagikan kepada peserta sebagai bahan belajar mandiri setelah sesi sharing. Sebagian besar sumber berikut berasal dari lembaga resmi dan dapat diakses secara online. Pilih topik yang paling relevan dengan arah yang ingin dikembangkan.
+
+### A. Pengembangan karier profesional
+
+1. **[SIAPkerja – Kementerian Ketenagakerjaan](https://siapkerja.kemnaker.go.id/)**  
+   Platform layanan ketenagakerjaan, termasuk informasi pelatihan, produktivitas, sertifikasi, dan layanan pasar kerja. Cocok untuk mulai mengeksplorasi pelatihan serta peluang kerja.
+
+2. **[Karirhub – Kementerian Ketenagakerjaan](https://karirhub.kemnaker.go.id/)**  
+   Informasi lowongan kerja dan layanan pencarian pekerjaan. Peserta dapat mengamati kualifikasi yang sering diminta perusahaan untuk posisi yang dituju.
+
+3. **[Ikatan Akuntan Indonesia (IAI)](https://iaiglobal.or.id/)**  
+   Organisasi profesi akuntansi Indonesia. Pelajari informasi profesi, kegiatan pengembangan kompetensi, standar, dan jalur sertifikasi.
+
+4. **[Informasi Sertifikasi IAI – Chartered Accountant Indonesia](https://web.iaiglobal.or.id/Sertifikasi-IAI/FAQ%20-%20Informasi%20Umum)**  
+   Penjelasan mengenai sertifikasi CA Indonesia, kompetensi profesional, etika, integritas, dan pengembangan profesional berkelanjutan. Peserta perlu memeriksa persyaratan terbaru langsung di situs IAI.
+
+### B. Belajar menjadi pengusaha
+
+5. **[EntrepreneurHub – Kementerian UMKM](https://ehub.kemenkopukm.go.id/)**  
+   Ekosistem wirausaha Indonesia yang menyediakan informasi untuk mencari ide usaha, memulai, mengelola, dan mengembangkan bisnis, termasuk akses materi dan dukungan ekosistem.
+
+6. **[Materi dan Ebook EntrepreneurHub](https://ehub.kemenkopukm.go.id/ebook)**  
+   Kumpulan materi kewirausahaan, termasuk topik perencanaan bisnis, keuangan, legalitas, produksi, pemasaran, sumber daya manusia, operasional, dan pengembangan usaha.
+
+7. **[SBA – Plan Your Business](https://www.sba.gov/counseling/plan-your-business/)** *(bahasa Inggris)*  
+   Panduan menyusun rencana bisnis, riset pasar, analisis kompetitor, menghitung biaya awal, dan memahami kebutuhan pendanaan. Prinsipnya dapat dipelajari, tetapi aturan hukum dan perizinan harus mengikuti ketentuan Indonesia.
+
+8. **[SBA – Manage Your Business](https://www.sba.gov/counseling/manage-your-business/)** *(bahasa Inggris)*  
+   Materi pengelolaan usaha, termasuk pembukuan, keuangan, pemasaran, penjualan, pengelolaan karyawan, pajak, dan kepatuhan. Gunakan sebagai referensi konsep; untuk penerapan pajak dan hukum, rujuk aturan Indonesia.
+
+### C. Penguatan kompetensi akunting dan keuangan
+
+9. **[Ikatan Akuntan Indonesia – IAI](https://iaiglobal.or.id/)**  
+   Referensi utama untuk mengenal perkembangan profesi akuntansi di Indonesia. Telusuri informasi standar, etika profesi, pendidikan, dan kegiatan profesional.
+
+10. **[SBA – Manage Your Business: Finance](https://www.sba.gov/counseling/manage-your-business/)** *(bahasa Inggris)*  
+    Bacaan pengantar tentang pentingnya pencatatan pemasukan dan pengeluaran, neraca, proyeksi arus kas, dan analisis biaya-manfaat dalam menjaga keberlangsungan usaha kecil.
+
+### D. Cara menggunakan referensi ini
+
+- Jika ingin **berkarier sebagai profesional akuntansi**, mulai dari IAI, pelajari kompetensi yang dibutuhkan untuk posisi berikutnya, lalu susun rencana pengembangan kemampuan.
+- Jika ingin **mencari peluang kerja atau pelatihan**, mulai dari SIAPkerja dan Karirhub. Bandingkan persyaratan lowongan dengan kemampuan yang sudah dimiliki.
+- Jika ingin **mencoba membangun usaha**, mulai dari EntrepreneurHub. Pelajari kebutuhan pelanggan, penawaran, pemasaran, pencatatan keuangan, dan legalitas.
+- Jika ingin **memahami pengelolaan bisnis lebih dalam**, gunakan panduan SBA sebagai bahan belajar konsep, bukan sebagai pengganti aturan Indonesia.
+
+**Catatan:** Ketersediaan program, tautan, persyaratan sertifikasi, dan kebijakan dapat berubah. Periksa informasi terbaru pada situs resmi masing-masing lembaga. Materi ini bersifat edukasi umum, bukan nasihat hukum, pajak, atau investasi.
